@@ -49,7 +49,7 @@ multi-doc-research-assistant/
 
 ```bash
 # 1. Clone and enter
-git clone https://github.com/Vedant-1404/multi-doc-research-assistant.git
+git clone https://github.com/todz-09/multi-doc-research-assistant.git
 cd multi-doc-research-assistant
 
 # 2. Create virtual environment
